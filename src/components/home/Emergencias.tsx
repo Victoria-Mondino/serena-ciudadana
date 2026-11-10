@@ -11,9 +11,15 @@ const lineas = [
 
 export function Emergencias() {
   return (
-    <Card>
+    <Card className="relative overflow-hidden border-red-200/70 dark:border-red-500/25">
+      <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-red-500 via-red-600 to-rose-700" aria-hidden />
       <div className="flex flex-wrap items-center justify-between gap-x-3">
-        <h2 className="text-base font-bold text-ink">¿Una emergencia?</h2>
+        <h2 className="flex items-center gap-2 text-base font-extrabold text-ink">
+          <span className="grid h-8 w-8 place-items-center rounded-lg bg-red-600 text-white">
+            <Siren className="h-4 w-4" aria-hidden />
+          </span>
+          ¿Una emergencia?
+        </h2>
         <Link to="/telefonos" className="flex min-h-[44px] items-center gap-1 text-sm font-semibold text-primary-ink hover:underline">
           Todos los teléfonos <ArrowRight className="h-4 w-4" aria-hidden />
         </Link>

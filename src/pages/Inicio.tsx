@@ -26,14 +26,8 @@ export default function Inicio() {
     <AvisosBanner key="avisos" clima={clima.clima} />,
     <ResumenCuenta key="resumen" />,
     <AccesosRapidos key="accesos" />,
-    <div key="barrios-camara" className="grid gap-7 lg:grid-cols-[minmax(0,1fr)_380px]">
-      <div className="min-w-0">
-        <HoyEnBarrios />
-      </div>
-      <div className="min-w-0">
-        <CamaraEnVivo />
-      </div>
-    </div>,
+    <CamaraEnVivo key="camara" />,
+    <HoyEnBarrios key="barrios" />,
     <NoticiasGrid key="noticias" />,
     <div key="contacto" className="grid gap-4 md:grid-cols-2">
       <Emergencias />

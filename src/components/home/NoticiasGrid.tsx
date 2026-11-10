@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Newspaper } from 'lucide-react'
+import { SeccionTitulo } from './SeccionTitulo'
 import { ErrorState, Skeleton } from '@/components/ui'
 import { NoticiaCard } from '@/components/noticias/NoticiaCard'
 import { useAsync } from '@/hooks/useAsync'
@@ -12,14 +13,18 @@ export function NoticiasGrid() {
 
   return (
     <section aria-labelledby="noticias-titulo">
-      <div className="mb-3 flex items-center justify-between">
-        <h2 id="noticias-titulo" className="text-lg font-bold text-ink">
-          Últimas noticias
-        </h2>
-        <Link to="/noticias" className="flex min-h-[44px] items-center gap-1 rounded-xl px-2 text-sm font-semibold text-primary-ink hover:underline">
-          Ver todas <ArrowRight className="h-4 w-4" aria-hidden />
-        </Link>
-      </div>
+      <SeccionTitulo
+        id="noticias-titulo"
+        etiqueta="Qué pasa en la ciudad"
+        titulo="Últimas noticias"
+        icon={Newspaper}
+        tono="bg-fuchsia-100 text-fuchsia-700 dark:bg-fuchsia-500/15 dark:text-fuchsia-300"
+        accion={
+          <Link to="/noticias" className="flex min-h-[44px] shrink-0 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-primary-ink hover:underline">
+            Ver todas <ArrowRight className="h-4 w-4" aria-hidden />
+          </Link>
+        }
+      />
 
       {status === 'error' && !data ? (
         <div className="rounded-3xl border border-line bg-surface">

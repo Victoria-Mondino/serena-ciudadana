@@ -27,7 +27,8 @@ export function AppShell() {
   }, [location.pathname])
 
   return (
-    <div className="min-h-dvh overflow-x-clip bg-bg">
+    <div className="isolate min-h-dvh overflow-x-clip bg-bg">
+      <div className="fondo-ambiente pointer-events-none fixed inset-0 -z-10 print:hidden" aria-hidden />
       <a
         href="#contenido"
         className="sr-only z-[80] rounded-xl bg-primary px-4 py-3 font-semibold text-primary-fg focus:not-sr-only focus:fixed focus:left-4 focus:top-4"

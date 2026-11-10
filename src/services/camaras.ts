@@ -1,14 +1,31 @@
-import { camarasOficiales, camarasTemporales, type Camara } from '@/config/camaras'
+import { camarasOficiales, camarasPublicas, type Camara } from '@/config/camaras'
 
-/** Si hay alguna cámara oficial cargada, se muestran solo las oficiales; si no, las temporales. */
+/** Cámaras que fallaron en esta visita: se mandan al final de la lista */
+const caidas = new Set<string>()
+
+export function marcarCaida(id: string) {
+  caidas.add(id)
+}
+
+export function estaCaida(id: string) {
+  return caidas.has(id)
+}
+
+/** Primero las oficiales con URL, después las públicas; las que fallaron en esta visita, al final */
 export function getCamarasActivas(): Camara[] {
-  const oficiales = camarasOficiales.filter((c) => c.embedUrl.trim())
-  return oficiales.length ? oficiales : camarasTemporales.filter((c) => c.embedUrl.trim())
+  const todas = [...camarasOficiales.filter((c) => c.embedUrl.trim()), ...camarasPublicas.filter((c) => c.embedUrl.trim())]
+  return [...todas.filter((c) => !caidas.has(c.id)), ...todas.filter((c) => caidas.has(c.id))]
 }
 
 /** Cámaras oficiales todavía sin URL (para mostrarlas como "próximamente") */
 export function getCamarasPendientes(): Camara[] {
   return camarasOficiales.filter((c) => !c.embedUrl.trim())
+}
+
+/** Miniatura de la transmisión (solo YouTube) */
+export function miniatura(c: Camara): string | null {
+  const id = fuenteDeVideo(c.embedUrl, { autoplay: false }).videoId
+  return id ? `https://i.ytimg.com/vi/${id}/hqdefault_live.jpg` : null
 }
 
 export interface FuenteVideo {

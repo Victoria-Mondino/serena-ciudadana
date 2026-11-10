@@ -51,10 +51,18 @@ export function HoyEnBarrios() {
 
   return (
     <section aria-labelledby="barrios-titulo">
-      <div className="mb-3 flex items-center justify-between gap-3">
-        <h2 id="barrios-titulo" className="text-lg font-bold text-ink">
-          {dia === 'hoy' ? 'Hoy' : 'Mañana'} en los barrios
-        </h2>
+      <div className="mb-3 flex flex-wrap items-end justify-between gap-3">
+        <div className="flex min-w-0 items-center gap-3">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">
+            <MapPin className="h-5 w-5" aria-hidden />
+          </span>
+          <div className="min-w-0">
+            <p className="text-2xs font-extrabold uppercase tracking-[0.14em] text-subtle">Servicios municipales</p>
+            <h2 id="barrios-titulo" className="text-lg font-extrabold leading-tight text-ink">
+              {dia === 'hoy' ? 'Hoy' : 'Mañana'} en los barrios
+            </h2>
+          </div>
+        </div>
         <Segmented
           label="Elegí el día"
           value={dia}
@@ -62,7 +70,7 @@ export function HoyEnBarrios() {
             setDia(v)
             setAbierto(null)
           }}
-          className="w-44"
+          className="w-full sm:w-40 sm:shrink-0"
           options={[
             { value: 'hoy', label: 'Hoy' },
             { value: 'manana', label: 'Mañana' },

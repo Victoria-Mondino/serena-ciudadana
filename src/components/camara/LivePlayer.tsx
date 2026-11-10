@@ -42,7 +42,18 @@ function HoraEnVivo() {
  * - `lazy`: no carga el video hasta que el reproductor entra en pantalla (ahorra datos en el celular).
  * - Detecta errores de YouTube y transmisiones finalizadas y muestra un mensaje diseñado.
  */
-export function LivePlayer({ camara, lazy = false, className }: { camara: Camara; lazy?: boolean; className?: string }) {
+export function LivePlayer({
+  camara,
+  lazy = false,
+  className,
+  onFalla,
+}: {
+  camara: Camara
+  lazy?: boolean
+  className?: string
+  /** Si se pasa, en lugar de mostrar el error se avisa para cambiar a otra cámara */
+  onFalla?: () => void
+}) {
   const contenedor = useRef<HTMLDivElement>(null)
   const iframe = useRef<HTMLIFrameElement>(null)
   const [visible, setVisible] = useState(!lazy)
@@ -81,7 +92,7 @@ export function LivePlayer({ camara, lazy = false, className }: { camara: Camara
     }
     let player: { destroy: () => void } | null = null
     let vivo = true
-    const timeout = window.setTimeout(() => vivo && setEstado((e) => (e === 'cargando' ? 'error' : e)), 20000)
+    const timeout = window.setTimeout(() => vivo && setEstado((e) => (e === 'cargando' ? 'error' : e)), 15000)
 
     if (fuente.esYouTube) {
       cargarApiYouTube()
@@ -120,6 +131,11 @@ export function LivePlayer({ camara, lazy = false, className }: { camara: Camara
   }
 
   const fallo = estado === 'error' || estado === 'terminado'
+
+  useEffect(() => {
+    if (fallo && onFalla) onFalla()
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fallo])
 
   return (
     <div ref={contenedor} className={cn('relative aspect-video overflow-hidden bg-brand-950', className)}>
@@ -162,7 +178,7 @@ export function LivePlayer({ camara, lazy = false, className }: { camara: Camara
             <span className="grid h-14 w-14 place-items-center rounded-2xl bg-white/10 ring-1 ring-white/15">
               <VideoOff className="h-7 w-7 text-white/80" aria-hidden />
             </span>
-            <p className="mt-4 font-bold">{estado === 'terminado' ? 'La transmisión está en pausa' : 'No pudimos conectar con la cámara'}</p>
+            <p className="mt-4 font-bold">{estado === 'terminado' ? 'La transmisión está en pausa' : 'Ninguna cámara responde ahora'}</p>
             <p className="mt-1 text-sm text-white/70">
               {estado === 'terminado'
                 ? 'La cámara dejó de transmitir por un momento. Volvé a intentar en unos minutos.'
@@ -184,8 +200,8 @@ export function LivePlayer({ camara, lazy = false, className }: { camara: Camara
         <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-2 p-3">
           <div className="flex flex-wrap items-center gap-1.5">
             <EnVivoBadge />
-            {camara.tipo === 'temporal' && (
-              <span className="rounded-md bg-amber-400 px-2 py-1 text-2xs font-extrabold uppercase tracking-wider text-amber-950 shadow-lg">Provisoria</span>
+            {camara.tipo === 'oficial' && (
+              <span className="rounded-md bg-white px-2 py-1 text-2xs font-extrabold uppercase tracking-wider text-brand-900 shadow-lg">Oficial</span>
             )}
           </div>
           <HoraEnVivo />

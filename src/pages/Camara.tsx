@@ -1,101 +1,103 @@
-import { useState } from 'react'
-import { Check, Clock, MapPin, Video } from 'lucide-react'
+import { useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
+import { AnimatePresence, motion } from 'framer-motion'
+import { Clock, Info, MapPin, Video } from 'lucide-react'
 import { PageHeader } from '@/components/layout/PageHeader'
-import { Badge, Card, EmptyState } from '@/components/ui'
+import { Badge, Card, EmptyState, Segmented } from '@/components/ui'
 import { LivePlayer } from '@/components/camara/LivePlayer'
-import { getCamarasActivas, getCamarasPendientes } from '@/services/camaras'
+import { MiniaturaCamara } from '@/components/camara/MiniaturaCamara'
+import { useCamaraConRespaldo } from '@/hooks/useCamaraConRespaldo'
+import { getCamarasPendientes } from '@/services/camaras'
+import type { RegionCamara } from '@/config/camaras'
 import { municipio } from '@/config/municipio'
-import { cn } from '@/lib/cn'
+
+const REGIONES: RegionCamara[] = ['Córdoba', 'Buenos Aires', 'Litoral', 'Patagonia', 'Tierra del Fuego', 'Todo el país']
 
 export default function Camara() {
-  const camaras = getCamarasActivas()
+  const [params, setParams] = useSearchParams()
+  const { camara, lista, elegir, onFalla, aviso } = useCamaraConRespaldo(params.get('cam'))
+  const [region, setRegion] = useState<'Todas' | RegionCamara>('Todas')
   const pendientes = getCamarasPendientes()
-  const [id, setId] = useState(camaras[0]?.id)
-  const actual = camaras.find((c) => c.id === id) ?? camaras[0]
+
+  const visibles = useMemo(() => lista.filter((c) => region === 'Todas' || c.region === region), [lista, region])
+  const regionesConCamaras = REGIONES.filter((r) => lista.some((c) => c.region === r))
+
+  const ver = (id: string) => {
+    elegir(id)
+    setParams({ cam: id }, { replace: true })
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
 
   return (
     <>
-      <PageHeader title="Cámara en vivo" subtitle={`${municipio.nombre} en tiempo real`} back />
-      <div className="mx-auto max-w-6xl px-4 py-4 sm:px-6 lg:px-10 lg:py-2">
-        {!actual ? (
+      <PageHeader title="Cámaras en vivo" subtitle={`${lista.length} cámaras de Argentina en tiempo real`} back />
+      <div className="mx-auto max-w-6xl space-y-6 px-4 pb-6 pt-4 sm:px-6 lg:px-10 lg:pt-0">
+        {!camara ? (
           <Card padding="none">
-            <EmptyState icon={<Video className="h-7 w-7" />} title="No hay cámaras disponibles" description="Estamos trabajando para sumar cámaras de la ciudad. Volvé a visitarnos pronto." />
+            <EmptyState icon={<Video className="h-7 w-7" />} title="No hay cámaras disponibles" description="Volvé a intentar en unos minutos." />
           </Card>
         ) : (
-          <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_320px]">
-            <div className="min-w-0 space-y-4">
-              <Card padding="none" className="overflow-hidden">
-                <LivePlayer camara={actual} />
-                <div className="p-4 sm:p-5">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <h2 className="text-lg font-bold text-ink">{actual.nombre}</h2>
-                    {actual.tipo === 'temporal' ? <Badge tone="warning">Cámara provisoria</Badge> : <Badge tone="success">Oficial</Badge>}
-                  </div>
-                  <p className="mt-1 flex items-center gap-1 text-sm text-muted">
-                    <MapPin className="h-4 w-4 shrink-0" aria-hidden />
-                    {actual.ubicacion}
-                  </p>
-                  {actual.descripcion && <p className="mt-3 text-sm text-muted">{actual.descripcion}</p>}
+          <Card padding="none" className="overflow-hidden">
+            <div>
+              <LivePlayer key={camara.id} camara={camara} onFalla={onFalla} />
+              <div className="flex flex-col gap-2 p-5 sm:p-6">
+                <div className="flex flex-wrap items-center gap-2">
+                  <Badge tone={camara.tipo === 'oficial' ? 'success' : 'info'}>{camara.tipo === 'oficial' ? 'Cámara oficial' : 'Cámara pública'}</Badge>
+                  <span className="text-xs font-semibold text-subtle">{camara.region}</span>
                 </div>
-              </Card>
-              {actual.tipo === 'temporal' && (
-                <p className="rounded-2xl border border-amber-300/60 bg-amber-50 p-4 text-sm text-amber-900 dark:border-amber-400/25 dark:bg-amber-500/10 dark:text-amber-200">
-                  Esta es una cámara pública de otra ciudad que usamos de forma provisoria. Cuando esté instalada la cámara oficial de {municipio.nombre}, la vas a ver acá automáticamente.
+                <h2 className="text-xl font-extrabold leading-tight text-ink">{camara.nombre}</h2>
+                <p className="flex items-center gap-1.5 text-sm text-muted">
+                  <MapPin className="h-4 w-4 shrink-0" aria-hidden /> {camara.ubicacion}
                 </p>
-              )}
+                {camara.descripcion && <p className="text-sm text-muted">{camara.descripcion}</p>}
+                {camara.fuente && <p className="mt-auto text-xs text-subtle">Transmisión de {camara.fuente} en YouTube</p>}
+                <AnimatePresence>
+                  {aviso && (
+                    <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} role="status" className="flex gap-2 rounded-xl bg-amber-50 p-3 text-xs text-amber-900 dark:bg-amber-500/10 dark:text-amber-200">
+                      <Info className="mt-px h-4 w-4 shrink-0" aria-hidden /> {aviso}
+                    </motion.p>
+                  )}
+                </AnimatePresence>
+              </div>
             </div>
-
-            <aside aria-labelledby="selector-camaras">
-              <h2 id="selector-camaras" className="mb-3 text-sm font-bold uppercase tracking-wider text-subtle">
-                Cámaras
-              </h2>
-              <ul className="space-y-2">
-                {camaras.map((c) => {
-                  const activa = c.id === actual.id
-                  return (
-                    <li key={c.id}>
-                      <button
-                        type="button"
-                        onClick={() => setId(c.id)}
-                        aria-pressed={activa}
-                        className={cn(
-                          'flex min-h-[64px] w-full items-center gap-3 rounded-2xl border p-3 text-left transition-colors',
-                          activa ? 'border-primary/40 bg-primary-soft' : 'border-line bg-surface hover:bg-surface-2',
-                        )}
-                      >
-                        <span className={cn('grid h-10 w-10 shrink-0 place-items-center rounded-xl', activa ? 'bg-primary text-primary-fg' : 'bg-surface-2 text-muted')}>
-                          {activa ? <Check className="h-5 w-5" /> : <Video className="h-5 w-5" />}
-                        </span>
-                        <span className="min-w-0 flex-1">
-                          <span className="block truncate text-sm font-bold text-ink">{c.nombre}</span>
-                          <span className="block truncate text-xs text-muted">{c.ubicacion}</span>
-                        </span>
-                        <span className="flex items-center gap-1 text-2xs font-bold uppercase text-red-700 dark:text-red-400">
-                          <span className="h-1.5 w-1.5 animate-live-pulse rounded-full bg-red-600 dark:bg-red-400" aria-hidden />
-                          Vivo
-                        </span>
-                      </button>
-                    </li>
-                  )
-                })}
-                {pendientes.map((c) => (
-                  <li key={c.id}>
-                    <div className="flex min-h-[64px] items-center gap-3 rounded-2xl border border-dashed border-line p-3 opacity-80">
-                      <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-surface-2 text-subtle">
-                        <Clock className="h-5 w-5" aria-hidden />
-                      </span>
-                      <span className="min-w-0 flex-1">
-                        <span className="block truncate text-sm font-bold text-ink">{c.nombre}</span>
-                        <span className="block truncate text-xs text-muted">{c.ubicacion}</span>
-                      </span>
-                      <Badge size="sm">Próximamente</Badge>
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </aside>
-          </div>
+          </Card>
         )}
+
+        <section aria-labelledby="todas-camaras" className="space-y-4">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <h2 id="todas-camaras" className="text-lg font-bold text-ink">
+              Todas las cámaras
+            </h2>
+          </div>
+          <Segmented
+            label="Filtrar por región"
+            scrollable
+            value={region}
+            onChange={setRegion}
+            options={[{ value: 'Todas' as const, label: 'Todas', count: lista.length }, ...regionesConCamaras.map((r) => ({ value: r, label: r, count: lista.filter((c) => c.region === r).length }))]}
+          />
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+            {pendientes.map((c) => (
+              <li key={c.id}>
+                <div className="relative grid aspect-video place-items-center overflow-hidden rounded-2xl border-2 border-dashed border-line bg-surface-2/60 p-3 text-center">
+                  <div>
+                    <Clock className="mx-auto h-5 w-5 text-subtle" aria-hidden />
+                    <p className="mt-1 text-sm font-bold text-ink">{c.nombre}</p>
+                    <p className="text-xs text-muted">Cámara oficial · próximamente</p>
+                  </div>
+                </div>
+              </li>
+            ))}
+            {visibles.map((c) => (
+              <li key={c.id}>
+                <MiniaturaCamara camara={c} activa={c.id === camara?.id} onClick={() => ver(c.id)} />
+              </li>
+            ))}
+          </ul>
+          <p className="text-xs text-subtle">
+            Las cámaras públicas son transmisiones de terceros en YouTube. Si alguna deja de transmitir, la app pasa sola a otra. Cuando esté instalada la cámara oficial de {municipio.nombre}, va a aparecer primera.
+          </p>
+        </section>
       </div>
     </>
   )
