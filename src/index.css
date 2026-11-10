@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Tokens de color de Serena Ciudadana.
+  Valores en RGB separados por espacios para poder usar opacidad en Tailwind (bg-primary/10).
+  Para cambiar la paleta institucional, editá estos valores (y los de src/config/municipio.ts para el manifest).
+*/
+@layer base {
+  :root {
+    --bg: 245 247 251;
+    --surface: 255 255 255;
+    --surface-2: 238 242 249;
+    --line: 222 229 240;
+    --ink: 13 22 45;
+    --muted: 71 85 105;
+    --subtle: 94 108 132;
+
+    --primary: 27 58 156; /* azul profundo #1B3A9C */
+    --primary-fg: 255 255 255;
+    --primary-soft: 232 239 255;
+    --primary-ink: 27 58 156;
+
+    --accent: 14 165 233; /* celeste #0EA5E9 */
+    --accent-soft: 224 245 254;
+    --accent-ink: 3 105 161;
+
+    --ring: 14 165 233;
+    color-scheme: light;
+  }
+
+  .dark {
+    --bg: 7 12 27;
+    --surface: 14 22 44;
+    --surface-2: 22 33 62;
+    --line: 34 48 84;
+    --ink: 238 243 250;
+    --muted: 170 184 206;
+    --subtle: 140 156 182;
+
+    --primary: 53 99 219;
+    --primary-fg: 255 255 255;
+    --primary-soft: 25 42 92;
+    --primary-ink: 141 176 244;
+
+    --accent: 56 189 248;
+    --accent-soft: 12 44 70;
+    --accent-ink: 125 211 252;
+
+    --ring: 56 189 248;
+    color-scheme: dark;
+  }
+
+  /* Modo "texto grande" (accesibilidad): escala toda la interfaz porque Tailwind usa rem */
+  html.texto-grande {
+    font-size: 112.5%;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+
+  :focus-visible {
+    outline: 3px solid rgb(var(--ring));
+    outline-offset: 2px;
+  }
+
+  /* Los hijos de una grilla pueden achicarse: evita desbordes por textos truncados */
+  :where(.grid) > * {
+    min-width: 0;
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.25);
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  html.dark {
+    /* El comprobante siempre se imprime en claro */
+    --bg: 255 255 255;
+    --surface: 255 255 255;
+    --surface-2: 245 247 251;
+    --line: 222 229 240;
+    --ink: 13 22 45;
+    --muted: 71 85 105;
+    --subtle: 94 108 132;
+  }
+}

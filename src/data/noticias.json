@@ -1,0 +1,204 @@
+[
+  {
+    "id": "n-001",
+    "titulo": "Comenzó la repavimentación de la avenida San Martín",
+    "bajada": "La obra abarca 14 cuadras entre el puente del arroyo y la rotonda de acceso norte. Se trabajará por tramos para no cortar el tránsito por completo.",
+    "categoria": "Obras",
+    "zona": "Centro",
+    "fecha": "2026-11-09",
+    "imagen": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [
+      "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=70",
+      "https://images.unsplash.com/photo-1581094271901-8022df4466f9?auto=format&fit=crop&w=1200&q=70"
+    ],
+    "destacada": true,
+    "lectura": 3,
+    "cuerpo": [
+      "Este lunes arrancaron los trabajos de repavimentación integral de la avenida San Martín, una de las arterias más transitadas de Villa Serena. La obra incluye el fresado de la carpeta asfáltica existente, la reparación de la base y la colocación de una nueva capa de concreto asfáltico en caliente.",
+      "Las tareas se realizarán por tramos de dos cuadras, de lunes a sábado entre las 7 y las 18. Durante ese horario el tránsito se desviará por calle Belgrano y Rivadavia, con señalización y personal de tránsito en cada esquina.",
+      "\"Es una obra que los vecinos venían pidiendo hace años. La hicimos con fondos propios y va a estar terminada antes de la temporada de verano\", señaló la secretaria de Obras Públicas, Ing. Laura Ferreyra.",
+      "Además del asfalto, se renovarán las rampas de accesibilidad en todas las esquinas y se demarcará una ciclovía sobre la mano oeste."
+    ]
+  },
+  {
+    "id": "n-002",
+    "titulo": "Campaña de vacunación antigripal en los centros de salud barriales",
+    "bajada": "Hasta el 30 de noviembre se aplican dosis gratuitas a mayores de 65, embarazadas, personal de salud y personas con factores de riesgo.",
+    "categoria": "Salud",
+    "zona": "Toda la ciudad",
+    "fecha": "2026-11-08",
+    "imagen": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": true,
+    "lectura": 2,
+    "cuerpo": [
+      "La Secretaría de Salud lanzó la campaña de vacunación antigripal en los cinco centros de atención primaria de la ciudad. No hace falta turno: alcanza con presentarse con DNI y, si se tiene, el carnet de vacunación.",
+      "Los vacunatorios funcionan de lunes a viernes de 8 a 14 en el CAPS El Mirador, CAPS Centro, CAPS Los Molles, CAPS Barrio Norte y el Hospital Municipal Dr. Arturo Illia.",
+      "Las personas con movilidad reducida pueden pedir la vacunación a domicilio llamando al 0800-555-7373 opción 3."
+    ]
+  },
+  {
+    "id": "n-003",
+    "titulo": "Llega la 12ª Fiesta de las Sierras con más de 40 artistas locales",
+    "bajada": "Será el fin de semana del 28 y 29 de noviembre en el anfiteatro municipal. La entrada es libre y gratuita.",
+    "categoria": "Cultura",
+    "zona": "Villa del Lago",
+    "fecha": "2026-11-07",
+    "imagen": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [
+      "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=70",
+      "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1200&q=70"
+    ],
+    "destacada": true,
+    "lectura": 3,
+    "cuerpo": [
+      "La Fiesta de las Sierras vuelve con su edición número 12 y una grilla que combina folclore, rock, cuarteto y propuestas para las infancias. Habrá además una feria de artesanos y emprendedores gastronómicos con más de 60 puestos.",
+      "El sábado cerrará el grupo serrano Los Del Molle y el domingo será el turno del cuarteto característico de la región. Las actividades empiezan a las 17 ambos días.",
+      "El municipio dispondrá un servicio especial de transporte urbano gratuito desde los barrios hacia el anfiteatro, con salidas cada 20 minutos."
+    ]
+  },
+  {
+    "id": "n-004",
+    "titulo": "Nuevo cronograma de recolección diferenciada de residuos",
+    "bajada": "Desde el 16 de noviembre, los secos se recolectan martes y viernes en todos los barrios. Los húmedos siguen siendo diarios.",
+    "categoria": "Servicios",
+    "zona": "Toda la ciudad",
+    "fecha": "2026-11-06",
+    "imagen": "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": true,
+    "lectura": 2,
+    "cuerpo": [
+      "Con la incorporación de dos nuevos camiones compactadores, la recolección diferenciada llega a toda la ciudad. Los residuos secos (papel, cartón, plásticos, vidrio y metales) se retiran martes y viernes a partir de las 20.",
+      "Los vecinos pueden pedir gratis su bolsa verde reutilizable en el Punto Limpio de calle Mitre 820 o en cualquier delegación municipal.",
+      "Recordá sacar los residuos solo en el horario indicado y en los cestos elevados para evitar que los animales rompan las bolsas."
+    ]
+  },
+  {
+    "id": "n-005",
+    "titulo": "Abrió la inscripción a las escuelitas deportivas de verano",
+    "bajada": "Natación, fútbol, vóley, hockey y atletismo para chicos y chicas de 4 a 16 años en el Polideportivo Municipal.",
+    "categoria": "Deportes",
+    "zona": "Barrio Norte",
+    "fecha": "2026-11-05",
+    "imagen": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 2,
+    "cuerpo": [
+      "Las escuelitas funcionarán del 4 de enero al 26 de febrero, de lunes a viernes, en turnos mañana y tarde. La inscripción es gratuita y se hace de forma presencial en el Polideportivo con el DNI del menor y el certificado de aptitud física.",
+      "Este año se suman cupos para chicos con discapacidad con acompañamiento de profesores especializados en educación física adaptada."
+    ]
+  },
+  {
+    "id": "n-006",
+    "titulo": "Entregamos 120 netbooks a estudiantes del último año del secundario",
+    "bajada": "El programa Conectar Serena alcanzó a los cuatro colegios secundarios de la ciudad, públicos y privados.",
+    "categoria": "Educación",
+    "zona": "Centro",
+    "fecha": "2026-11-04",
+    "imagen": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 2,
+    "cuerpo": [
+      "En un acto en el Centro Cultural, el intendente entregó las computadoras a los estudiantes de sexto año. Cada equipo incluye software educativo y un año de conectividad móvil.",
+      "El programa se financia con el Fondo Municipal de Educación y prevé una nueva entrega en marzo para quienes ingresen al último año."
+    ]
+  },
+  {
+    "id": "n-007",
+    "titulo": "Plan de poda preventiva: cómo pedirla y qué árboles se priorizan",
+    "bajada": "Las cuadrillas trabajan por zonas hasta fines de diciembre. Los ejemplares con riesgo de caída tienen prioridad.",
+    "categoria": "Servicios",
+    "zona": "Los Molles",
+    "fecha": "2026-11-03",
+    "imagen": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 3,
+    "cuerpo": [
+      "La Dirección de Espacios Verdes inició el plan anual de poda preventiva en el arbolado público. Los vecinos no pueden podar por su cuenta los árboles de la vereda: es necesario hacer el pedido a través de la app, en la sección Reclamos, categoría Arbolado.",
+      "Se priorizan los ejemplares secos, inclinados o con ramas sobre cables, y los que obstruyen luminarias o señales de tránsito."
+    ]
+  },
+  {
+    "id": "n-008",
+    "titulo": "Inauguramos la nueva plaza saludable en barrio Los Molles",
+    "bajada": "Tiene juegos integradores, estaciones de ejercicio, bebedero, luminarias LED y un sector para mascotas.",
+    "categoria": "Obras",
+    "zona": "Los Molles",
+    "fecha": "2026-11-01",
+    "imagen": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 2,
+    "cuerpo": [
+      "La plaza ocupa una manzana completa que antes era un baldío. Se plantaron 45 árboles nativos —algarrobos, chañares y espinillos— y se instaló riego por goteo.",
+      "La obra se definió a través del Presupuesto Participativo 2025, con más de 800 votos de vecinos del sector."
+    ]
+  },
+  {
+    "id": "n-009",
+    "titulo": "Castraciones gratuitas de perros y gatos en el Centro de Zoonosis",
+    "bajada": "Se atienden con turno previo de lunes a viernes. También se aplica la vacuna antirrábica sin costo.",
+    "categoria": "Salud",
+    "zona": "Quilmes",
+    "fecha": "2026-10-30",
+    "imagen": "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 2,
+    "cuerpo": [
+      "El Centro de Zoonosis amplió su capacidad y ahora realiza 30 castraciones diarias. Los turnos se sacan desde la app, en la sección Turnos, trámite Castración y vacunación de mascotas.",
+      "El animal debe tener al menos seis meses, estar en ayunas de 8 horas y llegar con collar y correa (perros) o en transportadora (gatos)."
+    ]
+  },
+  {
+    "id": "n-010",
+    "titulo": "Taller gratuito de cerámica y alfarería en el Centro Cultural",
+    "bajada": "Comienza el 17 de noviembre, con dos encuentros semanales. Los materiales los pone el municipio.",
+    "categoria": "Cultura",
+    "zona": "Centro",
+    "fecha": "2026-10-28",
+    "imagen": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 1,
+    "cuerpo": [
+      "El taller está pensado para personas mayores de 16 años, sin experiencia previa. Hay 20 cupos por turno y la inscripción se hace en la recepción del Centro Cultural, Belgrano 315."
+    ]
+  },
+  {
+    "id": "n-011",
+    "titulo": "Maratón Villa Serena 10K: ya se pueden inscribir",
+    "bajada": "La carrera será el domingo 6 de diciembre con largada en la plaza San Martín. Habrá categoría participativa de 3 km.",
+    "categoria": "Deportes",
+    "zona": "Centro",
+    "fecha": "2026-10-26",
+    "imagen": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 2,
+    "cuerpo": [
+      "La inscripción cuesta $8.000 para la distancia competitiva y es gratuita para la participativa. Todo lo recaudado se destina a la cooperadora del Hospital Municipal.",
+      "El circuito recorre la costanera del arroyo y el camino a los miradores, con dos puestos de hidratación."
+    ]
+  },
+  {
+    "id": "n-012",
+    "titulo": "Biblioteca Municipal: nuevo horario extendido y préstamo de e-books",
+    "bajada": "Desde noviembre abre de lunes a sábado de 8 a 20 y suma una plataforma de libros digitales para socios.",
+    "categoria": "Educación",
+    "zona": "Centro",
+    "fecha": "2026-10-24",
+    "imagen": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1200&q=70",
+    "galeria": [],
+    "destacada": false,
+    "lectura": 2,
+    "cuerpo": [
+      "La Biblioteca Municipal Domingo F. Sarmiento amplió su horario de atención y ahora abre también los sábados. Además, los socios pueden acceder a más de 3.000 títulos digitales desde el celular.",
+      "Asociarse es gratuito para vecinos de Villa Serena: solo hay que presentar el DNI con domicilio en la ciudad."
+    ]
+  }
+]

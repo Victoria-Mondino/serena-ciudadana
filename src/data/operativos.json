@@ -1,0 +1,33 @@
+{
+  "barrios": ["Centro", "Malvinas Argentinas", "Quilmes", "El Mirador", "Los Molles", "Barrio Norte", "Villa del Lago"],
+  "cronograma": [
+    { "id": "res-malvinas", "tipo": "residuos", "barrio": "Malvinas Argentinas", "dias": [2, 4, 6], "horario": "20:00 a 23:00", "detalle": "Sacá las bolsas después de las 20 y en cestos elevados." },
+    { "id": "res-quilmes", "tipo": "residuos", "barrio": "Quilmes", "dias": [1, 3, 5], "horario": "20:00 a 23:00", "detalle": "Sacá las bolsas después de las 20 y en cestos elevados." },
+    { "id": "res-centro", "tipo": "residuos", "barrio": "Centro", "dias": [1, 2, 3, 4, 5, 6], "horario": "21:00 a 00:00", "detalle": "Recolección diaria en el radio céntrico." },
+    { "id": "res-mirador", "tipo": "residuos", "barrio": "El Mirador", "dias": [2, 4, 6], "horario": "19:30 a 22:30", "detalle": "Sacá las bolsas después de las 19:30." },
+    { "id": "res-molles", "tipo": "residuos", "barrio": "Los Molles", "dias": [1, 3, 5], "horario": "19:30 a 22:30", "detalle": "Sacá las bolsas después de las 19:30." },
+    { "id": "res-norte", "tipo": "residuos", "barrio": "Barrio Norte", "dias": [2, 4, 6], "horario": "20:30 a 23:30", "detalle": "Sacá las bolsas después de las 20:30." },
+    { "id": "res-lago", "tipo": "residuos", "barrio": "Villa del Lago", "dias": [1, 3, 5], "horario": "20:30 a 23:30", "detalle": "Sacá las bolsas después de las 20:30." },
+
+    { "id": "sec-ciudad", "tipo": "reciclables", "barrio": "Toda la ciudad", "dias": [2, 5], "horario": "desde las 20:00", "detalle": "Papel, cartón, plásticos, vidrio y latas, limpios y secos, en la bolsa verde." },
+
+    { "id": "ver-quilmes", "tipo": "verdes", "barrio": "Quilmes", "dias": [2], "horario": "8:00 a 13:00", "detalle": "Pasto en bolsas y ramas atadas de hasta 1,5 m, sobre la vereda." },
+    { "id": "ver-malvinas", "tipo": "verdes", "barrio": "Malvinas Argentinas", "dias": [3], "horario": "8:00 a 13:00", "detalle": "Pasto en bolsas y ramas atadas de hasta 1,5 m, sobre la vereda." },
+    { "id": "ver-mirador", "tipo": "verdes", "barrio": "El Mirador", "dias": [4], "horario": "8:00 a 13:00", "detalle": "Pasto en bolsas y ramas atadas de hasta 1,5 m, sobre la vereda." },
+    { "id": "ver-molles", "tipo": "verdes", "barrio": "Los Molles", "dias": [1], "horario": "8:00 a 13:00", "detalle": "Pasto en bolsas y ramas atadas de hasta 1,5 m, sobre la vereda." },
+    { "id": "ver-norte", "tipo": "verdes", "barrio": "Barrio Norte", "dias": [5], "horario": "8:00 a 13:00", "detalle": "Pasto en bolsas y ramas atadas de hasta 1,5 m, sobre la vereda." },
+    { "id": "ver-lago", "tipo": "verdes", "barrio": "Villa del Lago", "dias": [6], "horario": "8:00 a 12:00", "detalle": "Pasto en bolsas y ramas atadas de hasta 1,5 m, sobre la vereda." },
+
+    { "id": "bach-centro", "tipo": "bacheo", "barrio": "Centro", "dias": [1, 2, 3, 4, 5], "horario": "7:00 a 18:00", "detalle": "Repavimentación de Av. San Martín entre Belgrano y Rivadavia. Desvío por Mitre." },
+    { "id": "bach-quilmes", "tipo": "bacheo", "barrio": "Quilmes", "dias": [3, 4], "horario": "7:00 a 14:00", "detalle": "Bacheo en calle Las Heras, del 100 al 600." },
+    { "id": "bach-norte", "tipo": "bacheo", "barrio": "Barrio Norte", "dias": [1, 2], "horario": "7:00 a 14:00", "detalle": "Bacheo en calle Sarmiento y pasaje Los Andes." },
+
+    { "id": "poda-molles", "tipo": "poda", "barrio": "Los Molles", "dias": [2, 4], "horario": "7:30 a 13:00", "detalle": "Poda preventiva del arbolado público. No estaciones bajo los árboles marcados." },
+    { "id": "poda-mirador", "tipo": "poda", "barrio": "El Mirador", "dias": [1, 3], "horario": "7:30 a 13:00", "detalle": "Poda preventiva del arbolado público." },
+
+    { "id": "desc-malvinas", "tipo": "descacharrado", "barrio": "Malvinas Argentinas", "dias": [2], "horario": "8:00 a 12:00", "detalle": "Campaña contra el dengue: sacá a la vereda cacharros que junten agua." },
+    { "id": "desc-lago", "tipo": "descacharrado", "barrio": "Villa del Lago", "dias": [4], "horario": "8:00 a 12:00", "detalle": "Campaña contra el dengue: sacá a la vereda cacharros que junten agua." },
+
+    { "id": "barr-centro", "tipo": "barrido", "barrio": "Centro", "dias": [1, 2, 3, 4, 5, 6], "horario": "6:00 a 10:00", "detalle": "Barrido y limpieza de calles y plazas." }
+  ]
+}

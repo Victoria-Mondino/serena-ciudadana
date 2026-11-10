@@ -1,0 +1,83 @@
+{
+  "categorias": [
+    {
+      "id": "A",
+      "nombre": "Motocicletas",
+      "descripcion": "Ciclomotores, motocicletas y triciclos motorizados.",
+      "subclases": ["A.1: ciclomotores hasta 50 cc", "A.2: motos de 50 a 300 cc", "A.3: motos de más de 300 cc", "A.4: triciclos y cuatriciclos"],
+      "edadMinima": "16 años para A.1 (con autorización) · 17 años para el resto",
+      "vigencia": "Hasta 5 años según la edad",
+      "requisitos": ["Para A.3 se pide haber tenido A.2 durante al menos 2 años", "Examen práctico con la moto de la categoría solicitada", "Casco certificado el día del examen práctico"]
+    },
+    {
+      "id": "B",
+      "nombre": "Autos y camionetas",
+      "descripcion": "Automóviles, camionetas y casas rodantes motorizadas hasta 3.500 kg.",
+      "subclases": ["B.1: autos y camionetas hasta 3.500 kg", "B.2: B.1 con acoplado o casa rodante no motorizada de hasta 750 kg"],
+      "edadMinima": "17 años (menores de 18, con autorización de madre, padre o tutor)",
+      "vigencia": "Hasta 5 años según la edad (primera licencia: 1 año)",
+      "requisitos": ["La primera licencia es de principiante: durante 6 meses llevás el cartel de principiante", "Examen práctico en un vehículo propio o de autoescuela, con seguro y VTV al día"]
+    },
+    {
+      "id": "C",
+      "nombre": "Camiones",
+      "descripcion": "Camiones sin acoplado y casas rodantes motorizadas de más de 3.500 kg.",
+      "subclases": ["C.1: camiones hasta 12.000 kg", "C.2: camiones de 12.000 a 24.000 kg", "C.3: camiones de más de 24.000 kg"],
+      "edadMinima": "21 años",
+      "vigencia": "1 a 2 años según la edad (licencia profesional)",
+      "requisitos": ["Tener licencia clase B con al menos 1 año de antigüedad", "Certificado de antecedentes penales", "Curso de capacitación para conductores profesionales"]
+    },
+    {
+      "id": "D",
+      "nombre": "Transporte de pasajeros",
+      "descripcion": "Taxis, remises, colectivos, transporte escolar y vehículos de emergencia.",
+      "subclases": ["D.1: hasta 8 pasajeros (taxis, remises)", "D.2: más de 8 pasajeros (colectivos, combis)", "D.3: servicios de urgencia y emergencia", "D.4: transporte escolar"],
+      "edadMinima": "21 años",
+      "vigencia": "1 a 2 años según la edad (licencia profesional)",
+      "requisitos": ["Tener licencia clase B con al menos 1 año de antigüedad", "Certificado de antecedentes penales", "Examen psicofísico ampliado", "Curso de primeros auxilios (D.3 y D.4)"]
+    },
+    {
+      "id": "E",
+      "nombre": "Vehículos articulados y maquinaria",
+      "descripcion": "Camiones con acoplado o articulados, y maquinaria especial no agrícola.",
+      "subclases": ["E.1: camiones articulados o con acoplado", "E.2: maquinaria especial no agrícola"],
+      "edadMinima": "21 años",
+      "vigencia": "1 a 2 años según la edad (licencia profesional)",
+      "requisitos": ["Tener licencia clase C con al menos 1 año de antigüedad", "Certificado de antecedentes penales", "Curso de capacitación específico para la categoría"]
+    }
+  ],
+  "documentacion": [
+    "DNI original y fotocopia (con domicilio en Villa Serena)",
+    "Licencia anterior, si tenés (renovación, ampliación o duplicado)",
+    "Certificado de antecedentes penales (Reincidencia) para licencias profesionales",
+    "Comprobante de pago del CENAT (Certificado Nacional de Antecedentes de Tránsito)",
+    "Grupo sanguíneo y factor (se puede acreditar en el examen psicofísico)",
+    "Anteojos o lentes de contacto si los usás"
+  ],
+  "costos": [
+    { "concepto": "Licencia original (A o B)", "valor": 38000, "detalle": "Incluye exámenes y curso de educación vial" },
+    { "concepto": "Renovación (A o B)", "valor": 32000, "detalle": "Psicofísico y emisión" },
+    { "concepto": "Ampliación de categoría", "valor": 18000, "detalle": "Se suma a la renovación si coinciden" },
+    { "concepto": "Licencia profesional (C, D o E)", "valor": 45000, "detalle": "Original o renovación" },
+    { "concepto": "Duplicado por robo o extravío", "valor": 15000, "detalle": "Con denuncia policial" },
+    { "concepto": "Mayores de 70 años", "valor": 0, "detalle": "Sin cargo la tasa municipal" }
+  ],
+  "pasos": [
+    { "titulo": "Sacá tu turno", "detalle": "Desde esta app, en Turnos → Licencia de conducir. Elegís el tipo de trámite, el día y el horario.", "aplica": "todos" },
+    { "titulo": "Pagá el CENAT y reuní la documentación", "detalle": "El CENAT es un certificado nacional que se paga online. Llevá impreso o en el celular el comprobante.", "aplica": "todos" },
+    { "titulo": "Control de documentación y foto", "detalle": "El día del turno, llegá 10 minutos antes al Centro de Licencias. Verificamos tus datos y te sacamos la foto.", "aplica": "todos" },
+    { "titulo": "Examen psicofísico", "detalle": "Control de visión, audición y reflejos con el equipo médico municipal. Dura unos 15 minutos.", "aplica": "todos" },
+    { "titulo": "Curso y examen teórico", "detalle": "Curso de educación vial de 2 horas y examen de opción múltiple. Podés practicar con el simulador de esta página.", "aplica": "original-ampliacion" },
+    { "titulo": "Examen práctico", "detalle": "En el circuito municipal: maniobras, estacionamiento y circulación. Vení con un vehículo con seguro y VTV al día.", "aplica": "original-ampliacion" },
+    { "titulo": "Retirá tu licencia", "detalle": "La impresión tarda unos 7 días hábiles. Te avisamos por la app; mientras tanto tenés la versión digital.", "aplica": "todos" }
+  ],
+  "faq": [
+    { "p": "¿Puedo renovar si mi licencia ya venció?", "r": "Sí. Si venció hace menos de 90 días hacés una renovación común. Si pasaron más de 90 días, tenés que volver a rendir el examen teórico; si pasó más de un año, también el práctico." },
+    { "p": "¿Cuánto tiempo antes puedo renovar?", "r": "Podés renovar desde 60 días antes del vencimiento sin perder los días que te quedan: la nueva licencia se cuenta desde la fecha de vencimiento de la anterior." },
+    { "p": "Me mudé a Villa Serena, ¿dónde renuevo?", "r": "Acá. Primero actualizá el domicilio de tu DNI en el Registro Civil y después sacá turno de renovación. Si tu licencia es de otra provincia, igual la renovás en Villa Serena." },
+    { "p": "¿Qué pasa si no apruebo el examen teórico?", "r": "Podés volver a rendirlo a partir de los 15 días, sin costo extra, hasta dos veces. Te recomendamos practicar con el simulador." },
+    { "p": "¿Puedo hacer el examen práctico con mi auto?", "r": "Sí, siempre que tenga seguro vigente, VTV al día, la cédula del vehículo y que esté en buen estado. También podés usar el de una autoescuela habilitada." },
+    { "p": "Perdí mi licencia, ¿qué hago?", "r": "Hacé la denuncia por extravío en la comisaría o en línea, y sacá turno de duplicado. Mientras tanto podés circular con la licencia digital." },
+    { "p": "¿Las personas con discapacidad pagan?", "r": "No pagan la tasa municipal presentando el Certificado Único de Discapacidad (CUD). Si necesitás un vehículo adaptado para el examen, avisalo en Observaciones al sacar el turno." }
+  ]
+}

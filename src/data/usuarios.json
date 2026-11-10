@@ -1,0 +1,13 @@
+[
+  {
+    "dni": "30123456",
+    "password": "demo1234",
+    "nombre": "Martina",
+    "apellido": "Giménez",
+    "email": "martina.gimenez@correo.com.ar",
+    "telefono": "3541 55-1234",
+    "domicilio": "Los Aromos 1240",
+    "fechaAlta": "2024-03-12",
+    "barrio": "El Mirador"
+  }
+]

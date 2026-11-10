@@ -1,0 +1,63 @@
+[
+  {
+    "id": "licencia",
+    "nombre": "Licencia de conducir",
+    "descripcion": "Original, renovación o ampliación de categoría",
+    "icono": "licencia",
+    "oficina": "Centro de Licencias · Av. San Martín 450",
+    "duracionMin": 45,
+    "subtramites": [
+      { "id": "original", "nombre": "Original", "detalle": "Primera licencia. Incluye examen teórico y práctico." },
+      { "id": "renovacion", "nombre": "Renovación", "detalle": "Tu licencia vence o venció hace menos de 90 días." },
+      { "id": "ampliacion", "nombre": "Ampliación", "detalle": "Sumar una categoría nueva a tu licencia actual." }
+    ],
+    "requisitos": ["DNI original y fotocopia", "Licencia anterior (renovación o ampliación)", "Certificado de antecedentes (Reincidencia)", "Comprobante de pago del CENAT", "Anteojos o lentes si los usás para manejar"]
+  },
+  {
+    "id": "rentas",
+    "nombre": "Rentas",
+    "descripcion": "Planes de pago, reclamos de tasas, cambio de titularidad",
+    "icono": "rentas",
+    "oficina": "Rentas · Palacio Municipal, Av. San Martín 450",
+    "duracionMin": 20,
+    "subtramites": [],
+    "requisitos": ["DNI", "Última boleta de la tasa o patente", "Escritura o título del vehículo (cambio de titularidad)"]
+  },
+  {
+    "id": "registro-civil",
+    "nombre": "Registro Civil",
+    "descripcion": "Nacimientos, matrimonios, defunciones y actas",
+    "icono": "registro",
+    "oficina": "Registro Civil · Belgrano 120",
+    "duracionMin": 30,
+    "subtramites": [
+      { "id": "nacimiento", "nombre": "Inscripción de nacimiento", "detalle": "Dentro de los 40 días del nacimiento." },
+      { "id": "matrimonio", "nombre": "Matrimonio", "detalle": "Reserva de fecha e inicio del trámite." },
+      { "id": "actas", "nombre": "Copia de actas", "detalle": "Partidas de nacimiento, matrimonio o defunción." }
+    ],
+    "requisitos": ["DNI de las personas involucradas", "Certificado médico de nacimiento (inscripción)", "Testigos con DNI (matrimonio)"]
+  },
+  {
+    "id": "habilitaciones",
+    "nombre": "Habilitaciones comerciales",
+    "descripcion": "Habilitar un comercio, renovar o cambiar de rubro",
+    "icono": "habilitaciones",
+    "oficina": "Comercio e Industria · Mitre 300",
+    "duracionMin": 30,
+    "subtramites": [],
+    "requisitos": ["DNI y constancia de CUIT", "Contrato de alquiler o escritura del local", "Plano o croquis del local", "Certificado de bomberos (según rubro)"]
+  },
+  {
+    "id": "mascotas",
+    "nombre": "Castración y vacunación de mascotas",
+    "descripcion": "Gratuito para perros y gatos de vecinos de Villa Serena",
+    "icono": "mascotas",
+    "oficina": "Centro de Zoonosis · Ruta 38, km 2",
+    "duracionMin": 15,
+    "subtramites": [
+      { "id": "castracion", "nombre": "Castración", "detalle": "Mayores de 6 meses, con 8 horas de ayuno." },
+      { "id": "vacunacion", "nombre": "Vacuna antirrábica", "detalle": "A partir de los 3 meses de edad." }
+    ],
+    "requisitos": ["DNI del responsable con domicilio en Villa Serena", "Perros con collar y correa; gatos en transportadora", "Libreta sanitaria si la tenés"]
+  }
+]

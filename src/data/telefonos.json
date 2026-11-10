@@ -1,0 +1,43 @@
+{
+  "emergencias": [
+    { "numero": "911", "nombre": "Policía", "detalle": "Emergencias policiales", "icono": "policia" },
+    { "numero": "100", "nombre": "Bomberos", "detalle": "Incendios y rescates", "icono": "bomberos" },
+    { "numero": "107", "nombre": "Ambulancia", "detalle": "Emergencias médicas", "icono": "ambulancia" },
+    { "numero": "103", "nombre": "Defensa Civil", "detalle": "Tormentas, inundaciones, árboles caídos", "icono": "defensa" },
+    { "numero": "144", "nombre": "Violencia de género", "detalle": "Atención las 24 h, gratuita y confidencial", "icono": "genero" },
+    { "numero": "102", "nombre": "Niñas, niños y adolescentes", "detalle": "Derechos vulnerados", "icono": "ninez" }
+  ],
+  "grupos": [
+    {
+      "titulo": "Municipalidad",
+      "items": [
+        { "nombre": "Atención al Vecino", "telefono": "0800-555-7373", "horario": "Lunes a viernes de 7:30 a 13:00", "direccion": "Av. San Martín 450" },
+        { "nombre": "Guardia municipal", "telefono": "0800-555-7373 opción 9", "horario": "Las 24 horas", "direccion": "" },
+        { "nombre": "Rentas", "telefono": "03541 55-2210", "horario": "Lunes a viernes de 7:30 a 13:00", "direccion": "Palacio Municipal, Av. San Martín 450" },
+        { "nombre": "Centro de Licencias", "telefono": "03541 55-2230", "horario": "Lunes a viernes de 7:30 a 13:00", "direccion": "Av. San Martín 450" },
+        { "nombre": "Registro Civil", "telefono": "03541 55-2245", "horario": "Lunes a viernes de 7:30 a 13:00", "direccion": "Belgrano 120" },
+        { "nombre": "Comercio e Industria", "telefono": "03541 55-2260", "horario": "Lunes a viernes de 7:30 a 13:00", "direccion": "Mitre 300" },
+        { "nombre": "Defensa del Consumidor", "telefono": "03541 55-2275", "horario": "Lunes a viernes de 8:00 a 12:00", "direccion": "Mitre 300" }
+      ]
+    },
+    {
+      "titulo": "Salud",
+      "items": [
+        { "nombre": "Hospital Municipal Dr. Arturo Illia", "telefono": "03541 55-3000", "horario": "Guardia las 24 horas", "direccion": "Av. Libertad 1500" },
+        { "nombre": "CAPS Centro", "telefono": "03541 55-3110", "horario": "Lunes a viernes de 8:00 a 18:00", "direccion": "Rivadavia 230" },
+        { "nombre": "CAPS El Mirador", "telefono": "03541 55-3120", "horario": "Lunes a viernes de 8:00 a 14:00", "direccion": "Las Acacias 90" },
+        { "nombre": "CAPS Los Molles", "telefono": "03541 55-3130", "horario": "Lunes a viernes de 8:00 a 14:00", "direccion": "Los Algarrobos 400" },
+        { "nombre": "Centro de Zoonosis", "telefono": "03541 55-3200", "horario": "Lunes a viernes de 7:30 a 13:00", "direccion": "Ruta 38, km 2" }
+      ]
+    },
+    {
+      "titulo": "Servicios",
+      "items": [
+        { "nombre": "Cooperativa de Agua (guardia)", "telefono": "03541 55-4000", "horario": "Las 24 horas", "direccion": "" },
+        { "nombre": "Cooperativa Eléctrica (cortes de luz)", "telefono": "0800-555-3532", "horario": "Las 24 horas", "direccion": "" },
+        { "nombre": "Terminal de Ómnibus", "telefono": "03541 55-4300", "horario": "Todos los días de 5:00 a 24:00", "direccion": "Av. Cárcano y Ruta 38" },
+        { "nombre": "Oficina de Turismo", "telefono": "03541 55-4400", "horario": "Todos los días de 9:00 a 20:00", "direccion": "Plaza San Martín" }
+      ]
+    }
+  ]
+}

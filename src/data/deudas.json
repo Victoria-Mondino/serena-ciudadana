@@ -1,0 +1,312 @@
+{
+  "30123456": {
+    "inmuebles": [
+      {
+        "id": "inm-1",
+        "partida": "23-0145-7",
+        "direccion": "Los Aromos 1240, B° El Mirador",
+        "tipo": "Vivienda",
+        "superficie": "420 m²",
+        "cuotas": [
+          {
+            "id": "inm-1-2026-1",
+            "periodo": "Cuota 1/6 · Enero–Febrero 2026",
+            "vencimiento": "2026-02-15",
+            "monto": 19800,
+            "pagada": true
+          },
+          {
+            "id": "inm-1-2026-2",
+            "periodo": "Cuota 2/6 · Marzo–Abril 2026",
+            "vencimiento": "2026-04-15",
+            "monto": 20493,
+            "pagada": true
+          },
+          {
+            "id": "inm-1-2026-3",
+            "periodo": "Cuota 3/6 · Mayo–Junio 2026",
+            "vencimiento": "2026-06-15",
+            "monto": 21186,
+            "pagada": true
+          },
+          {
+            "id": "inm-1-2026-4",
+            "periodo": "Cuota 4/6 · Julio–Agosto 2026",
+            "vencimiento": "2026-08-15",
+            "monto": 21879,
+            "pagada": true
+          },
+          {
+            "id": "inm-1-2026-5",
+            "periodo": "Cuota 5/6 · Septiembre–Octubre 2026",
+            "vencimiento": "2026-10-15",
+            "monto": 22572,
+            "pagada": false
+          },
+          {
+            "id": "inm-1-2026-6",
+            "periodo": "Cuota 6/6 · Noviembre–Diciembre 2026",
+            "vencimiento": "2026-12-15",
+            "monto": 23265,
+            "pagada": false
+          }
+        ]
+      },
+      {
+        "id": "inm-2",
+        "partida": "23-0988-2",
+        "direccion": "Lote 14, Manzana C, B° Los Molles",
+        "tipo": "Terreno baldío",
+        "superficie": "600 m²",
+        "cuotas": [
+          {
+            "id": "inm-2-2026-1",
+            "periodo": "Cuota 1/6 · Enero–Febrero 2026",
+            "vencimiento": "2026-02-15",
+            "monto": 12400,
+            "pagada": true
+          },
+          {
+            "id": "inm-2-2026-2",
+            "periodo": "Cuota 2/6 · Marzo–Abril 2026",
+            "vencimiento": "2026-04-15",
+            "monto": 12834,
+            "pagada": true
+          },
+          {
+            "id": "inm-2-2026-3",
+            "periodo": "Cuota 3/6 · Mayo–Junio 2026",
+            "vencimiento": "2026-06-15",
+            "monto": 13268,
+            "pagada": true
+          },
+          {
+            "id": "inm-2-2026-4",
+            "periodo": "Cuota 4/6 · Julio–Agosto 2026",
+            "vencimiento": "2026-08-15",
+            "monto": 13702,
+            "pagada": false
+          },
+          {
+            "id": "inm-2-2026-5",
+            "periodo": "Cuota 5/6 · Septiembre–Octubre 2026",
+            "vencimiento": "2026-10-15",
+            "monto": 14136,
+            "pagada": false
+          },
+          {
+            "id": "inm-2-2026-6",
+            "periodo": "Cuota 6/6 · Noviembre–Diciembre 2026",
+            "vencimiento": "2026-12-15",
+            "monto": 14570,
+            "pagada": false
+          }
+        ]
+      }
+    ],
+    "vehiculos": [
+      {
+        "id": "veh-1",
+        "dominio": "AE384KZ",
+        "descripcion": "Volkswagen Gol Trend 1.6 · 2019",
+        "tipo": "Automóvil",
+        "cuotas": [
+          {
+            "id": "veh-1-2026-1",
+            "periodo": "Cuota 1/6 · Enero–Febrero 2026",
+            "vencimiento": "2026-02-20",
+            "monto": 31200,
+            "pagada": true
+          },
+          {
+            "id": "veh-1-2026-2",
+            "periodo": "Cuota 2/6 · Marzo–Abril 2026",
+            "vencimiento": "2026-04-20",
+            "monto": 32292,
+            "pagada": true
+          },
+          {
+            "id": "veh-1-2026-3",
+            "periodo": "Cuota 3/6 · Mayo–Junio 2026",
+            "vencimiento": "2026-06-20",
+            "monto": 33384,
+            "pagada": true
+          },
+          {
+            "id": "veh-1-2026-4",
+            "periodo": "Cuota 4/6 · Julio–Agosto 2026",
+            "vencimiento": "2026-08-20",
+            "monto": 34476,
+            "pagada": false
+          },
+          {
+            "id": "veh-1-2026-5",
+            "periodo": "Cuota 5/6 · Septiembre–Octubre 2026",
+            "vencimiento": "2026-10-20",
+            "monto": 35568,
+            "pagada": false
+          },
+          {
+            "id": "veh-1-2026-6",
+            "periodo": "Cuota 6/6 · Noviembre–Diciembre 2026",
+            "vencimiento": "2026-12-20",
+            "monto": 36660,
+            "pagada": false
+          }
+        ]
+      },
+      {
+        "id": "veh-2",
+        "dominio": "A123BCD",
+        "descripcion": "Honda Wave 110 · 2022",
+        "tipo": "Motocicleta",
+        "cuotas": [
+          {
+            "id": "veh-2-2026-1",
+            "periodo": "Cuota 1/6 · Enero–Febrero 2026",
+            "vencimiento": "2026-02-20",
+            "monto": 8900,
+            "pagada": true
+          },
+          {
+            "id": "veh-2-2026-2",
+            "periodo": "Cuota 2/6 · Marzo–Abril 2026",
+            "vencimiento": "2026-04-20",
+            "monto": 9212,
+            "pagada": true
+          },
+          {
+            "id": "veh-2-2026-3",
+            "periodo": "Cuota 3/6 · Mayo–Junio 2026",
+            "vencimiento": "2026-06-20",
+            "monto": 9523,
+            "pagada": true
+          },
+          {
+            "id": "veh-2-2026-4",
+            "periodo": "Cuota 4/6 · Julio–Agosto 2026",
+            "vencimiento": "2026-08-20",
+            "monto": 9835,
+            "pagada": true
+          },
+          {
+            "id": "veh-2-2026-5",
+            "periodo": "Cuota 5/6 · Septiembre–Octubre 2026",
+            "vencimiento": "2026-10-20",
+            "monto": 10146,
+            "pagada": true
+          },
+          {
+            "id": "veh-2-2026-6",
+            "periodo": "Cuota 6/6 · Noviembre–Diciembre 2026",
+            "vencimiento": "2026-12-20",
+            "monto": 10458,
+            "pagada": true
+          }
+        ]
+      }
+    ],
+    "comercios": [
+      {
+        "id": "com-1",
+        "cuit": "27-30123456-4",
+        "nombre": "Librería Las Sierras",
+        "rubro": "Librería y papelería",
+        "direccion": "Belgrano 210",
+        "cuotas": [
+          {
+            "id": "com-1-2026-01",
+            "periodo": "Enero 2026",
+            "vencimiento": "2026-02-10",
+            "monto": 14600,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-02",
+            "periodo": "Febrero 2026",
+            "vencimiento": "2026-03-10",
+            "monto": 14965,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-03",
+            "periodo": "Marzo 2026",
+            "vencimiento": "2026-04-10",
+            "monto": 15330,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-04",
+            "periodo": "Abril 2026",
+            "vencimiento": "2026-05-10",
+            "monto": 15695,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-05",
+            "periodo": "Mayo 2026",
+            "vencimiento": "2026-06-10",
+            "monto": 16060,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-06",
+            "periodo": "Junio 2026",
+            "vencimiento": "2026-07-10",
+            "monto": 16425,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-07",
+            "periodo": "Julio 2026",
+            "vencimiento": "2026-08-10",
+            "monto": 16790,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-08",
+            "periodo": "Agosto 2026",
+            "vencimiento": "2026-09-10",
+            "monto": 17155,
+            "pagada": true
+          },
+          {
+            "id": "com-1-2026-09",
+            "periodo": "Septiembre 2026",
+            "vencimiento": "2026-10-10",
+            "monto": 17520,
+            "pagada": false
+          },
+          {
+            "id": "com-1-2026-10",
+            "periodo": "Octubre 2026",
+            "vencimiento": "2026-11-10",
+            "monto": 17885,
+            "pagada": false
+          },
+          {
+            "id": "com-1-2026-11",
+            "periodo": "Noviembre 2026",
+            "vencimiento": "2026-12-10",
+            "monto": 18250,
+            "pagada": false
+          }
+        ]
+      }
+    ]
+  },
+  "consultaPublica": {
+    "partidas": {
+      "23-0145-7": true,
+      "23-0988-2": true,
+      "23-0500-1": false,
+      "23-1200-9": true
+    },
+    "dominios": {
+      "AE384KZ": true,
+      "A123BCD": false,
+      "AC555XY": true,
+      "OKL123": false
+    }
+  }
+}

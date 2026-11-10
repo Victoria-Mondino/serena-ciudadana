@@ -1,0 +1,16 @@
+[
+  { "fecha": "2026-11-23", "nombre": "Día de la Soberanía Nacional" },
+  { "fecha": "2026-11-27", "nombre": "Aniversario de Villa Serena (feriado local)" },
+  { "fecha": "2026-12-07", "nombre": "Feriado puente turístico" },
+  { "fecha": "2026-12-08", "nombre": "Inmaculada Concepción de María" },
+  { "fecha": "2026-12-24", "nombre": "Asueto administrativo (Nochebuena)" },
+  { "fecha": "2026-12-25", "nombre": "Navidad" },
+  { "fecha": "2026-12-31", "nombre": "Asueto administrativo (Fin de año)" },
+  { "fecha": "2027-01-01", "nombre": "Año Nuevo" },
+  { "fecha": "2027-02-08", "nombre": "Carnaval" },
+  { "fecha": "2027-02-09", "nombre": "Carnaval" },
+  { "fecha": "2027-03-24", "nombre": "Día Nacional de la Memoria por la Verdad y la Justicia" },
+  { "fecha": "2027-03-25", "nombre": "Jueves Santo" },
+  { "fecha": "2027-03-26", "nombre": "Viernes Santo" },
+  { "fecha": "2027-04-02", "nombre": "Día del Veterano y de los Caídos en Malvinas" }
+]

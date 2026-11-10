@@ -1,0 +1,8 @@
+node_modules
+dist
+dev-dist
+.DS_Store
+
+# Variables locales o secretas (.env y .env.example sí se versionan: no tienen datos secretos)
+.env.*.local
+.env.local
