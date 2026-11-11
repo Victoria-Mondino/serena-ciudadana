@@ -109,7 +109,7 @@ export function AvisosBanner({ clima }: { clima: Clima | null }) {
               {aviso.enlace && (
                 <Link
                   to={aviso.enlace}
-                  className="mt-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-full bg-white px-4 text-sm font-bold text-ink shadow-md transition-transform hover:scale-[1.03] active:scale-95"
+                  className="mt-3 inline-flex min-h-[40px] items-center gap-1.5 rounded-full bg-white px-4 text-sm font-bold text-slate-900 shadow-md transition-transform hover:scale-[1.03] active:scale-95"
                 >
                   Ver más <ArrowRight className="h-4 w-4" aria-hidden />
                 </Link>
